@@ -19,7 +19,7 @@ origin：https://github.com/xjsbx8/mochi-tree.git   ← 原作者仓库，别动
 ## 第 2 步：加一个属于你自己的 remote
 
 ```bash
-cd ~/Desktop/mochi-tree
+cd ~/Desktop/剩蛋树/mochi-tree
 git remote add mine https://github.com/<你的用户名>/<仓库名>.git
 ```
 
