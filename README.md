@@ -28,3 +28,17 @@ three.js r128 · Canvas 2D 转台图集 · 自定义 GLSL · Web Audio · MediaP
 ## License
 
 MIT
+
+---
+
+## 奶蛋版（本地二创，`naidan-tree` 分支）
+
+`nai-dan-tree.html` 是把树上的 64 只麻薯蛙换成《奶家族谱》里**奶蛋**的版本：
+
+- **角色**：身体、绿膜、凸唇都从《奶家族谱》的 `奶蛋-正式图.jpg` 抠图与量测而来（`naidan-body.png` / `naidan-eye.png` / `naidan-mouth.png`），9 帧转台在运行时合成，黑瞳仍由 shader 叠加（所以还能眨眼、跟着鼠标看）
+- **语音**：奶蛋「安迪」+ 奶蛙四条（`naidan-andy.mp3`、`naiwa-*.mp3`），戳蛋 / 拎起 / 放下 / 落树 / 多米诺 / 派对 / 心形 / 堆叠 / 超级爆发各有触发
+- **心形模式**：按实际蛋数铺满整条曲线，进入时自动转向镜头并暂停自转
+- **打开方式**：和 `index.html` 用同一个静态服务即可，`python3 -m http.server 8080` 后访问 `http://localhost:8080/nai-dan-tree.html`
+- 原版 `index.html` 未改动
+
+素材来源：《奶家族谱》（图内署名抖音号 70541096760）；「安迪」语音源自《王者荣耀》不知火舞登场台词，**公开发布前请自行确认授权**。
